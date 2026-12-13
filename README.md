@@ -65,6 +65,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/emberbanner-out node main.ts
 
 Screenshot scenes are built in: `game/index.html?shot=start|battle|enemy|victory`
 renders each deterministic scene immediately (see `shots.json`).
+Tip: hover any enemy in range to see the exact damage forecast before you commit to an attack.
 
 ---
 
